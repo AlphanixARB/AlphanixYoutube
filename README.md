@@ -33,7 +33,7 @@ Instead of blocking ads (which violates YouTube’s Terms of Service), this app:
 ## 🔧 Installation
 
 ### Option 1: Download APK (from Releases)
-1. Go to [Releases](https://github.com/AlphanixARB/AlphanixTube/releases)
+1. Go to [Releases](https://github.com/AlphanixARB/AlphanixYoutube/releases/tag/v1.1)
 2. Download `app-release.apk`
 3. Install it on your Android device (enable "Install from unknown sources" if needed)
 
