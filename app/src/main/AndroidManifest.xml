@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
+
     <uses-permission android:name="android.permission.INTERNET" />
+
     <application
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
@@ -12,28 +14,22 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.AlphanixYoutube"
         tools:targetApi="31">
+
         <activity
             android:name=".MainActivity"
             android:label="@string/app_name"
             android:exported="true"
-            android:launchMode="singleTop"
-            android:configChanges="orientation|screenSize|layoutDirection|keyboardHidden|screenLayout|smallestScreenSize"
+            android:launchMode="singleTask"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|layoutDirection|keyboardHidden"
             android:alwaysRetainTaskState="true"
+            android:supportsPictureInPicture="true"
             android:resizeableActivity="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
-
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
-        <activity
-            android:name=".VideoPlayerActivity"
-            android:label="@string/app_name"
-            android:exported="false"
-            android:launchMode="singleTop"
-            android:configChanges="orientation|screenSize|keyboardHidden|layoutDirection|screenLayout|smallestScreenSize"
-            android:supportsPictureInPicture="true"
-            android:resizeableActivity="true" />
+
     </application>
 
 </manifest>
